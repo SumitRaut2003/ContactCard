@@ -1,0 +1,90 @@
+* {
+  margin: 0px;
+  padding: 0px;
+
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  width: 100vw;
+  background: #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Background {
+  background-color: whitesmoke;
+  border-radius: 15px;
+  width: 200px;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: 0.1s ease-in-out;
+}
+.card:first-of-type {
+  margin-right: 25px;
+}
+.banner {
+  height: 100px;
+  width: 100%;
+  padding-top: 30px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  background-position: center;
+  background-size: cover;
+  background-image: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKM6rRET9CTBdVhMPRZIYaT3fHRVVEoIAZ9D3lR9da2ZlTlRdoK1X7E9mOcp7cNWP912Cq-fkhmdpD6byoX5EoDNkOHaoZa0xKcOx-ccCWxNU8Mr9TabV6dnRPqdhMD4T0EwbcX0Alxp9Z-85RRY_T8fynoHjQI38wuQcnTfwJL88JiGYW2x6jkmDR/s1600/bg-new-1.jpg);
+}
+.avatar {
+  height: 100px;
+  width: 100px;
+  margin: auto;
+  background-size: cover;
+  background-position: center;
+  background-image: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxivAs4UknzmDfLBXGMxQkayiZDhR2ftB4jcIV7LEnIEStiUyMygioZnbLXCAND-I_xWQpVp0jv-dv9NVNbuKn4sNpXYtLIJk2-IOdWQNpC2Ldapnljifu0pnQqAWU848Ja4lT9ugQex-nwECEh3a96GXwiRXlnGEE6FFF_tKm66IGe3fzmLaVIoNL/s1600/img_avatar.png);
+  border-radius: 100%;
+}
+h3 {
+  margin-top: 45px;
+  margin-bottom: 5px;
+  font-size: 18px;
+  color: #212121;
+}
+a {
+  display: block;
+  padding: 5px;
+  color: #9e9e9e;
+}
+a:hover {
+  color: black;
+}
+ul {
+  margin-top: 25px;
+  padding: 10px;
+}
+ul a {
+  display: inline;
+}
+ul a:hover {
+  color: rgb(5, 207, 207);
+}
+ul a i:hover {
+  transform: scale(1.5);
+  color: #2ab1ce;
+}
+.button {
+  padding: 10px 35px;
+
+  border-radius: 50px;
+  border: 0px;
+  background-color: #2ab1ce;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-size: 15px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+button:hover {
+  letter-spacing: 3px;
+  background-color: hsl(261deg 80% 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(93 24 220) 0px 7px 29px 0px;
+}
